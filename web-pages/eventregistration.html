@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Registration</title>
+  <style>
+    .box {
+      width: 300px;
+      margin: 80px auto;
+      border: 2px solid black;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Event Registration</h2>
+
+    <form>
+      <p>
+        Name:
+        <input type="text" name="name" required minlength="2">
+      </p>
+
+      <p>
+        Gender:
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="female"> Female
+      </p>
+
+      <p>
+        Select Event:
+        <select name="event" required>
+          <option value="">Choose event</option>
+          <option value="workshop">Workshop</option>
+          <option value="seminar">Seminar</option>
+          <option value="webinar">Webinar</option>
+          <option value="hackathon">Hackathon</option>
+        </select>
+      </p>
+
+      <button type="submit" style="background-color: blue; color: white;">Register</button>
+    </form>
+  </div>
+</body>
+</html>

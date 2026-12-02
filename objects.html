@@ -1,0 +1,17 @@
+<body>
+        <script>
+            let username=prompt("enter your name");
+            const student={
+                name:username,
+                greetings:function()
+                {
+                    return "<br> (In Function) my name is " + username;
+                }
+            };
+
+            document.write("<br><br>Name is : "+student.name);
+            document.write(student.greetings());
+            
+        </script>
+    </body>
+</html>

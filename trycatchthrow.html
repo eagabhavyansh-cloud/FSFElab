@@ -1,0 +1,15 @@
+<Script>
+    function checkAge(age){
+    if (age < 18){
+        throw " you are underage!";
+    }
+    return "Acess Granted!";
+    }
+    try{
+        let result = checkAge(20);
+        document.write(result);
+
+    }catch(error){
+        document.write("Error:", error);
+    }
+</Script>

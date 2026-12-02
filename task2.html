@@ -1,0 +1,12 @@
+<html>
+    <body>
+        <script>
+            let n = 10;
+            let numbers = Array.from({ length: n }, (_, i) => i + 1);
+            document.write("Values are " + numbers + "<br><br>");
+
+            let sum = numbers.reduce((acc, a) => acc + a, 0);
+            document.write("Sum of " + n + " numbers is " + sum + "<br><br>");
+        </script>
+    </body>
+</html>
